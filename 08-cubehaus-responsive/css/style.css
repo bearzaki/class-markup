@@ -36,20 +36,20 @@ p {
   letter-spacing: 0.1em;
 }
 
-.g-nav__list {
+.gnav__list {
   display: grid;
   grid-auto-flow: column;
   gap: 2rem;
 }
-.g-nav__list a {
+.gnav__list a {
   font-size: 0.75rem;
   line-height: 1.1666666667;
   transition: 0.2s;
 }
-.g-nav__list a:hover {
+.gnav__list a:hover {
   color: #e40065;
 }
-.g-nav__active {
+.gnav__accent {
   color: #e40065;
 }
 
@@ -120,7 +120,7 @@ p {
   margin: 1.5rem auto 0;
   border-bottom: 2px solid #e40065;
 }
-.philosophy__text {
+.philosophy__lead {
   display: grid;
   row-gap: 3rem;
   max-width: 48.75rem;
@@ -130,88 +130,88 @@ p {
   overflow-wrap: break-word;
 }
 
-.works {
+.portfolio {
   padding: 7.75rem 0;
   background-color: #f4f4f4;
 }
-.works__inner {
+.portfolio__inner {
   max-width: 1000px;
   width: 90%;
   margin-left: auto;
   margin-right: auto;
 }
-.works__title {
+.portfolio__title {
   margin-bottom: 4rem;
   font-size: 2rem;
   font-weight: bold;
   line-height: 1.6875;
   text-align: center;
 }
-.works__title::after {
+.portfolio__title::after {
   content: "";
   display: block;
   width: 6.25rem;
   margin: 1.5rem auto 0;
   border-bottom: 2px solid #e40065;
 }
-.works__list {
+.portfolio__list {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(18.75rem, 1fr));
   gap: 4rem 3.125rem;
 }
 
-.open {
+.schedule {
   padding: 7.75rem 0;
 }
-.open__inner {
+.schedule__inner {
   max-width: 1000px;
   width: 90%;
   margin-left: auto;
   margin-right: auto;
 }
-.open__title {
+.schedule__title {
   margin-bottom: 4rem;
   font-size: 2rem;
   font-weight: bold;
   line-height: 1.6875;
   text-align: center;
 }
-.open__title::after {
+.schedule__title::after {
   content: "";
   display: block;
   width: 6.25rem;
   margin: 1.5rem auto 0;
   border-bottom: 2px solid #e40065;
 }
-.open__scroll {
+.schedule__scroll {
   overflow-x: auto;
   -webkit-overflow-scrolling: touch;
   max-width: 50rem;
   margin: auto;
 }
-.open__scroll__inner {
+.schedule__scroll__inner {
   container-type: inline-size;
   min-width: 43.75rem;
 }
-.open__table {
+.schedule__table {
   width: 100%;
   border-collapse: collapse;
 }
-.open__table th {
+.schedule__table th {
   background-color: #edeff2;
 }
-.open__table th,
-.open__table td {
+.schedule__table th,
+.schedule__table td {
   padding: 0.9375rem 1.25rem;
   border: 1px solid #707070;
   white-space: nowrap;
   text-align: center;
 }
-.open__tips {
+.schedule__tips {
   margin-top: 1.5rem;
 }
 @container (width > 700px) {
-  .open__tips {
+  .schedule__tips {
     display: none;
   }
 }/*# sourceMappingURL=style.css.map */
