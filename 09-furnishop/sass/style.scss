@@ -71,6 +71,7 @@ body {
     color: $color-text;
     font-size: rem(16);
     font-family: $font-family-gothic;
-    line-height: 1.68;
-    background-color: $color-base;
+    line-height: math.div(27, 16);
+    letter-spacing: ls(0);
+    min-height: 1000px;
 }

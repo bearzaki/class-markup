@@ -2,6 +2,7 @@ body {
   color: #244d4d;
   font-size: 1rem;
   font-family: "Gill Sans", "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif;
-  line-height: 1.68;
-  background-color: #ffffff;
+  line-height: 1.6875;
+  letter-spacing: 0em;
+  min-height: 1000px;
 }/*# sourceMappingURL=style.css.map */
